@@ -17,6 +17,8 @@
 <meta property="og:description" content="Tecnologia para música, economia e gestão comercial.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hexagonaltecnologia-collab.github.io/">
+<meta property="og:image" content="https://hexagonaltecnologia-collab.github.io/afinador_certo_icone_512.png">
+<meta property="og:image:alt" content="Logo oficial do Afinador Certo">
 
 <style>
 * {
@@ -89,6 +91,33 @@ main {
     margin-bottom: 35px;
 }
 
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.app-logo {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+    object-fit: contain;
+    border-radius: 24px;
+    border: 1px solid #d4af37;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.22);
+}
+
+.app-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.app-heading h2 {
+    margin: 8px 0;
+    line-height: 1.4;
+}
+
 .tag {
     color: #e6c45c;
     font-size: 13px;
@@ -145,6 +174,25 @@ footer {
         padding: 22px;
     }
 
+    .app-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .app-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .app-heading h2 {
+        font-size: 24px;
+    }
+
+    .apps {
+        grid-template-columns: 1fr;
+    }
+
     .button {
         display: block;
         text-align: center;
@@ -171,9 +219,25 @@ footer {
 
 <section class="featured" id="afinador">
 
-    <span class="tag">APLICATIVO INTERNACIONAL</span>
+    <div class="app-header">
 
-    <h2>Afinador Certo — Afinador Universal e Metrônomo</h2>
+        <img
+            class="app-logo"
+            src="afinador_certo_icone_512.png"
+            alt="Logo oficial do Afinador Certo - Afinador Universal e Metrônomo"
+            width="120"
+            height="120"
+        >
+
+        <div class="app-heading">
+
+            <span class="tag">APLICATIVO INTERNACIONAL</span>
+
+            <h2>Afinador Certo — Afinador Universal e Metrônomo</h2>
+
+        </div>
+
+    </div>
 
     <p>
         Afine seu instrumento musical com precisão,
